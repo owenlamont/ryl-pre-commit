@@ -15,10 +15,10 @@ from pathlib import Path
 import re
 import subprocess  # ruff: ignore[suspicious-subprocess-import]
 import time
+import tomllib
 
 from packaging.requirements import Requirement
 from packaging.version import InvalidVersion, Version
-import tomllib
 import urllib3
 
 

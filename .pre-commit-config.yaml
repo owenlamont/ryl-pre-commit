@@ -51,3 +51,11 @@ repos:
     hooks:
       - id: zizmor
         args: [--min-severity, low, --min-confidence, medium]
+  - repo: local
+    hooks:
+      - id: uv-audit
+        name: uv audit
+        entry: uv audit --locked
+        language: system
+        pass_filenames: false
+        always_run: true

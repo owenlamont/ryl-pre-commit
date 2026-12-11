@@ -1,34 +1,33 @@
 version = 1
-revision = 3
-requires-python = ">=3.10"
+revision = 5
+requires-python = ">=3.11"
 
 [[package]]
 name = "ryl"
-version = "0.2.0"
+version = "0.30.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/88/f9/70495ffd29cc7d7665c35538b9b6ad1576b71e00abc0f8fc569730c1a73f/ryl-0.2.0.tar.gz", hash = "sha256:0b7d5eceeeeb5e0e1bbfcb29b840dd7e70ad3260d11b693032dc92864837542a", size = 18401, upload-time = "2025-09-10T11:31:18.626Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/db/49/ffa384b72f2f421cfffe0ec44d0095955dfb812db989799a799e3f4f5551/ryl-0.30.0.tar.gz", hash = "sha256:bb53fcbc0e4080f30c58661cdc1473914bed131da8c2f8bd240bb03ac55fbee5", size = 1175125, upload-time = "2026-11-17T05:50:52.052Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/18/98/7a592d86f6492700535f176b84b7ee1212606a570fe207432677be2b13b8/ryl-0.2.0-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:e94c66dee370e058ae23d451687c00d8e295e85121742aaf14f9e48a6c20cca4", size = 1167705, upload-time = "2025-09-10T11:30:59.01Z" },
-    { url = "https://files.pythonhosted.org/packages/b1/ba/769fa95118573aa41fdc8d77c93f4d91a6d2a6e3a8ab91699b2c695de33a/ryl-0.2.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:bc0447dc7de3e8cb89dadecc8e10024fd2bdcbd6e5f5ffeee612bef36cc37cf4", size = 1083018, upload-time = "2025-09-10T11:31:00.906Z" },
-    { url = "https://files.pythonhosted.org/packages/dd/11/467e93d0e4692ee26fbf8d65b73d660a962382f96ee7d693694283c8d6b6/ryl-0.2.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:501e4da9ec176ad7c60caa118cd4f9301c9dec669c00a683aab01fb895956efd", size = 1153103, upload-time = "2025-09-10T11:31:02.462Z" },
-    { url = "https://files.pythonhosted.org/packages/91/f2/9789e3a7d231fb807e636fa7e97c8fec8cf5ff3870a1628ece86fe49cebd/ryl-0.2.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:37d8f89c097817be3ff07c124f746e226d319118f8e31ec06d2cf75935c27bc7", size = 1117754, upload-time = "2025-09-10T11:31:04.252Z" },
-    { url = "https://files.pythonhosted.org/packages/71/3f/6e947deaf045f1a87ad7c55d3697d99640ebcb647eb0a887e64764ae5eef/ryl-0.2.0-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:60db9a5b9d9dcf13c2a56bcd5146194e1b17bc4a283f945a18ed553c5b9cfffd", size = 1269072, upload-time = "2025-09-10T11:31:06.415Z" },
-    { url = "https://files.pythonhosted.org/packages/3a/17/af3e1f6ebbd0120f384657b6e4696ac1834a194fadfddd524810beaa1983/ryl-0.2.0-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:2d82f00df8c06d1d0cce9f5f9e4932b4761652c30b61d11e3bd7925db9a277df", size = 1440734, upload-time = "2025-09-10T11:31:08.494Z" },
-    { url = "https://files.pythonhosted.org/packages/e3/2b/1931dc9944d67a7a7069b302e3dd9ecb018c2cc0624fb233badf1279f7e1/ryl-0.2.0-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:cccf90f7508cf55ad6596cca619637b4376a5923eecc5bf1f97ec686209a72b8", size = 1207909, upload-time = "2025-09-10T11:31:09.826Z" },
-    { url = "https://files.pythonhosted.org/packages/45/8f/1171738e48afd38f4cc86884e70baf4ad84f414e47966e61cf5ada6be0fc/ryl-0.2.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:f8d67aed91a6277b45e989181dd1c737666acbcc9f10ca00e657e2e1b32cb737", size = 1222034, upload-time = "2025-09-10T11:31:11.179Z" },
-    { url = "https://files.pythonhosted.org/packages/93/6b/88146c8c0fd2c8a0ce73250de3ff1719d2c0ddb2bc8afb2cb88d02d2f1a7/ryl-0.2.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:4031fa814e74072458dac3365733a134086903d666c436680acd33b97b9ee759", size = 1191419, upload-time = "2025-09-10T11:31:12.934Z" },
-    { url = "https://files.pythonhosted.org/packages/0e/f7/48b0d211e3b50c5fae262813af4e25dd77b2a5eadf13551968857d076e8b/ryl-0.2.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:ce596f7885f0682e185bb455b9e4c42882c7967d0c9d81672eb798097b57fa04", size = 1276789, upload-time = "2025-09-10T11:31:14.229Z" },
-    { url = "https://files.pythonhosted.org/packages/67/d7/46c246d27bfd7c4ef33984da436dc832aecc30e868f4d86048ead8017430/ryl-0.2.0-py3-none-win_amd64.whl", hash = "sha256:9df2464fc4cd1db7b6194e1b33d3779ef9f6acc09fe224449d438a51de1bbfa0", size = 944826, upload-time = "2025-09-10T11:31:15.636Z" },
-    { url = "https://files.pythonhosted.org/packages/7a/4f/fa62ad38f8f736f1bb5c9e49075edbe52c01c2bf374cdd648dee8d5c06c9/ryl-0.2.0-py3-none-win_arm64.whl", hash = "sha256:cc1bd68cc17fcff0c4878dbcf99458b547744ca007556964972527ade674311b", size = 859960, upload-time = "2025-09-10T11:31:17.324Z" },
+    { url = "https://files.pythonhosted.org/packages/82/a5/9a0481b0ac0a6a3e783ff8e58677f1a04abf28e4c44b5574a74948383e04/ryl-0.30.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:ba72b7b2405059c17a71b5db21447648750a2f063164f94ff1f34d0d9dde72f5", size = 6655694, upload-time = "2026-11-17T05:50:29.808Z" },
+    { url = "https://files.pythonhosted.org/packages/75/43/afff7784480cd818a11baf9b43ffdb12604646c7cef8cfe42b39dba8f71d/ryl-0.30.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:0e2d0a143d0e03070f690c3b4d3290dea067f6a57e746dcfbc8bd2f53576acfb", size = 6830550, upload-time = "2026-11-17T05:50:32.586Z" },
+    { url = "https://files.pythonhosted.org/packages/be/89/5dba81d7c0e8da63b81d553d857476480a04fe605f41d76f146c508f58a3/ryl-0.30.0-py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:2d4159a6e86794b8f88e307ebdafcaf4d4c51500663fcc813fe3a1ea170a2349", size = 6800264, upload-time = "2026-11-17T05:50:34.481Z" },
+    { url = "https://files.pythonhosted.org/packages/24/4d/dfa66d1c41c4cbe48dc2a197918788e41adf9a0b708b60707ba4a563a0de/ryl-0.30.0-py3-none-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:26ae29daa1edb3291732cb0cb8292f67a39f9caeac2ee2efcaef19fb9a9ab4d5", size = 7382387, upload-time = "2026-11-17T05:50:36.673Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/19/929aaa09d32eddd61667879d21f3c14da470f40ba5af5ef64f247ecfafe2/ryl-0.30.0-py3-none-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:d301db081fd3ceec53757d69c02bbf68e5d3da643213b4c95338970e961d8e90", size = 7741631, upload-time = "2026-11-17T05:50:38.906Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/89/4e1fe0b25098ef2588ad40bca4212f621ecb5445a8712835f07c5f7bc1c5/ryl-0.30.0-py3-none-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:a39303ee0f9bea465f045973d92716b303e824431fef88988468bf899299c2cb", size = 7980670, upload-time = "2026-11-17T05:50:40.598Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/55/356e2ac44d868d3bbec790b30165b815b732342f3cd8bb6fa18d8af1aaf5/ryl-0.30.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:eb4e402becd0f0d7a840eff089fa0cfa3d66ba83a9493d1b26d407122910f8d0", size = 7368717, upload-time = "2026-11-17T05:50:43.021Z" },
+    { url = "https://files.pythonhosted.org/packages/24/9f/eef0e1810df4b502bc880466bbb279bcd39aea4e8223d1de1cfc6faa0ef4/ryl-0.30.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:a9181acccc52dfe9f62f3083d9ee1c0140ec964d25a7ef662849c4675db8150c", size = 6802432, upload-time = "2026-11-17T05:50:44.798Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/92/158cd4183779b00d8c95499aaac7181a57354be9f5f444b43299b23f796e/ryl-0.30.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:12b318ba7dece1f5d8e3bd7334aaade6bbc21dfe5bfd6d7e137f73961803abc8", size = 7442219, upload-time = "2026-11-17T05:50:46.95Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/ff/fbe0341c4cc8110fae4415026797557e991146bfb6f96bb504539ec12937/ryl-0.30.0-py3-none-win_amd64.whl", hash = "sha256:bf8cbe3a39f8007c6e0b0b18c4cafef443d560b399fcad6a20f0d7e465ec11ee", size = 7620203, upload-time = "2026-11-17T05:50:48.637Z" },
+    { url = "https://files.pythonhosted.org/packages/99/e8/03e8fd355b6c62869bd7f5d5fc18fe7df8a8a21538b28699c52a442b3cb6/ryl-0.30.0-py3-none-win_arm64.whl", hash = "sha256:26b93896e8bb700c101b2cc31852da2273c472df46476524af7b1a6193af3425", size = 7036605, upload-time = "2026-11-17T05:50:50.362Z" },
 ]
 
 [[package]]
 name = "ryl-pre-commit"
 version = "0.0.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "ryl" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "ryl", specifier = "==0.2.0" }]
+requires-dist = [{ name = "ryl", specifier = "==0.30.0" }]
