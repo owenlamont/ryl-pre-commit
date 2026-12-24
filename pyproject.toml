@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 license = { file = "LICENSE" }
 keywords = ["yaml", "linter", "pre-commit", "rust"]
 dependencies = [
-    "ryl==0.30.1",
+    "ryl==0.31.0",
 ]
 
 [project.scripts]
